@@ -1,6 +1,6 @@
 __The game described on this page is only a proposal. No promises.__
 
-Now that [flask-bitjws](https://github.com/deginner/flask-bitjws) is free of known security issues, it is ready for pen testing. This [swagxample](https://github.com/isysd/swagxample) application is perfect, as it demonstrates how to protect a valuable secret (a coin) from theft.
+Now that [flask-bitjws](https://github.com/deginner/flask-bitjws) is free of known security issues, it is ready for pen testing. This [swagxample](https://github.com/deginner/swagxample) application is perfect, as it demonstrates how to protect a valuable secret (a coin) from theft.
 
 This capture the flag (CTF) game will feature a pot containing 1 [Bitcoin](http://bitcoin.com/). The server will sign and send replies using the private key that holds the pot, the respective Bitcoin address will be made public, and all the messages exchanged between client and server will follow the bitjws implementation. Participants will have open access to all source code for the server, as well as an [example Python client](https://github.com/deginner/bravado-bitjws).
 
@@ -8,6 +8,11 @@ This capture the flag (CTF) game will feature a pot containing 1 [Bitcoin](http:
 
 The rules of the competition will be as follows:
 
-1. Use any means of attack except against the app hosting. The app will be hosted on a free/cheap platform (probably [heroku](http://heroku.com/)) and it is the code that is the focus of the game, not deployment.
+1. Use any means of attack except against the app hosting. The app is hosted cheaply at http://swagxample.deginner.com/ and it is the code that is the focus of the game, not deployment.
 2. Contestants must publish the details of their attack online, preferably as an issue on the relevant github repository.
 3. While additional issue reports are appreciated, the organizers have a limited budget and cannot promise any monetary rewards beyond the bitcoins attached to the "flag" coin.
+
+##### Sudden Death
+If after 72 hours no one has managed to capture the flag from the [hosted](http://swagxample.deginner.com/) server a sudden death rule will be triggered:
+
+Contestants are allowed to run the swagxample app on their own up to date Ubuntu 14.04 server under a new system user. The first documented attacks against bitjws itself via memory leaks or other side channel attack that another system user could perpetrate against the swagxample app user will win the pot. Examples of such attacks are proposed [here](https://eprint.iacr.org/2014/161.pdf) and [here](http://eprint.iacr.org/2014/434.pdf).
