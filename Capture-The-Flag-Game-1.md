@@ -2,6 +2,8 @@
 
 Now that [flask-bitjws](https://github.com/deginner/flask-bitjws) is free of known security issues, it is ready for pen testing. This [swagxample](https://github.com/deginner/swagxample) application is perfect, as it demonstrates how to protect a valuable secret (a coin) from theft.
 
+Pot Bitcoin Address: http://btc.blockr.io/address/info/1AVV83Xa8E4yQGKrE4bZgi9rB2fDAEmySE
+
 Host server: http://swagxample.deginner.com/
 
 API Documentation: http://deginner.github.io/swagxample-ui/
