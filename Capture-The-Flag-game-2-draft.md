@@ -1,4 +1,4 @@
-__The game described on this page is only a proposal. No promises.__
+__The game described on this page is only a proposal, and it is also outdated. No promises.__
 
 After [Capture The Flag 1](https://github.com/isysd/swagxample/wiki/Capture-The-Flag) is complete, a follow up game may further explore the Deginner server framework. Currently, this consists of:
 
