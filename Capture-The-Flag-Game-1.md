@@ -32,6 +32,8 @@ Pot Bitcoin Address: http://btc.blockr.io/address/info/1AVV83Xa8E4yQGKrE4bZgi9rB
 
 Host server: http://swagxample.deginner.com/
 
+Developer live chat: https://gitter.im/deginner/bitjws
+
 # GOOD LUCK!
 
 \* While additional issue reports are appreciated, the organizers have a limited budget and cannot promise any monetary rewards beyond the bitcoins attached to the "flag" coin.
