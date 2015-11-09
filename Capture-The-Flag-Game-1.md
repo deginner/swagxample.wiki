@@ -2,19 +2,9 @@
 
 Now that [flask-bitjws](https://github.com/deginner/flask-bitjws) is free of known security issues, it is ready for pen testing. This [swagxample](https://github.com/deginner/swagxample) application is perfect, as it demonstrates how to protect a valuable secret (a coin) from theft.
 
-Pot Bitcoin Address: http://btc.blockr.io/address/info/1AVV83Xa8E4yQGKrE4bZgi9rB2fDAEmySE
-
-Host server: http://swagxample.deginner.com/
-
-API Documentation: http://deginner.github.io/swagxample-ui/
-
-Server Source Code: http://github.com/deginner/swagxample
-
-Bitjws Source Code: http://github.com/deginner/bitjws
-
 This capture the flag (CTF) game will feature a pot containing 1 [Bitcoin](http://bitcoin.com/).* The server will sign and send replies using the private key that holds the pot, the respective Bitcoin address will be made public, and all the messages exchanged between client and server will follow the bitjws implementation. Participants will have open access to all source code for the server, as well as an [example Python client](https://github.com/deginner/bravado-bitjws).
 
-...
+##### Rule
 
 There is one voluntary rule we ask competition participants to follow:
 
@@ -33,5 +23,17 @@ Use any means of attack except against the app hosting. The app is hosted cheapl
 If, after week 1, no one has managed to capture the flag from the [hosted](http://swagxample.deginner.com/) server a sudden death rule will be triggered, simulating partial server access:
 
 Contestants are allowed to run the swagxample app on their own up to date Ubuntu 14.04 server under a new system user. The first documented attacks against bitjws itself via memory leaks or other side channel attack that another system user could perpetrate against the swagxample app user will win the pot. Examples of such attacks are proposed [here](https://eprint.iacr.org/2014/161.pdf) and [here](http://eprint.iacr.org/2014/434.pdf).
+
+##### Resources
+
+Pot Bitcoin Address: http://btc.blockr.io/address/info/1AVV83Xa8E4yQGKrE4bZgi9rB2fDAEmySE
+
+Host server: http://swagxample.deginner.com/
+
+Bitjws Source Code: http://github.com/deginner/bitjws
+
+API Documentation: http://deginner.github.io/swagxample-ui/
+
+Server Source Code: http://github.com/deginner/swagxample
 
 \* While additional issue reports are appreciated, the organizers have a limited budget and cannot promise any monetary rewards beyond the bitcoins attached to the "flag" coin.
