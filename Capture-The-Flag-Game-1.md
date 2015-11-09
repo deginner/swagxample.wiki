@@ -1,6 +1,14 @@
-__The game described on this page is only a proposal. No promises.__
+##### 1 Bitcoin Prize
 
 Now that [flask-bitjws](https://github.com/deginner/flask-bitjws) is free of known security issues, it is ready for pen testing. This [swagxample](https://github.com/deginner/swagxample) application is perfect, as it demonstrates how to protect a valuable secret (a coin) from theft.
+
+Host server: http://swagxample.deginner.com/
+
+API Documentation: http://deginner.github.io/swagxample-ui/
+
+Server Source Code: http://github.com/deginner/swagxample
+
+Bitjws Source Code: http://github.com/deginner/bitjws
 
 This capture the flag (CTF) game will feature a pot containing 1 [Bitcoin](http://bitcoin.com/).* The server will sign and send replies using the private key that holds the pot, the respective Bitcoin address will be made public, and all the messages exchanged between client and server will follow the bitjws implementation. Participants will have open access to all source code for the server, as well as an [example Python client](https://github.com/deginner/bravado-bitjws).
 
