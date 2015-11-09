@@ -2,9 +2,11 @@ Now that [bitjws](https://github.com/deginner/bitjws) and [flask-bitjws](https:/
 
 ##### 1 Bitcoin Prize
 
-This capture the flag (CTF) game will feature a pot containing 1 [Bitcoin](http://bitcoin.com/).* The server will sign and send replies using the private key that holds the pot, the respective Bitcoin address will be made public, and all the messages exchanged between client and server will follow the bitjws implementation. Participants will have open access to all [documentation](http://deginner.github.io/swagxample-ui/) and [source code](http://github.com/deginner/swagxample) for the server, as well as an [example Python client](https://github.com/deginner/bravado-bitjws).
+This capture the flag (CTF) game will feature a pot containing 1 [Bitcoin](http://bitcoin.com/).* The server will sign and send replies using the private key that holds the pot, the respective Bitcoin address has been published below, and all the messages exchanged between client and server will follow the bitjws implementation.
 
-##### Rule
+##### Rules
+
+Participants will have open access to all [documentation](http://deginner.github.io/swagxample-ui/) and [source code](http://github.com/deginner/swagxample) for the server, as well as an [example Python client](https://github.com/deginner/bravado-bitjws).
 
 There is one voluntary rule we ask competition participants to follow:
 
